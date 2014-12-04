@@ -1,1 +1,1 @@
-Welcome to the Hemsideprojekt-1 wiki!
+Hemsideprojekt-1
