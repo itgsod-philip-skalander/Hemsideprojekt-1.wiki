@@ -14,4 +14,6 @@ Våra målgrupper vill inte ha slarvigt gjorda sidor, det ska se fint och prydli
 **Sitemap:**
 På första bilden hittar vi startsidan, här finns generell information om Restaurang Tranan. Nästa sida är Menyn, oftast när man kommer in på en restaurangsida så tittar man först vad det är för sorts restaurang och senare vad dem serverar, därför ligger Menyn näst intill Hem. När man senare tittat på menyn har man bestämt sig att lämna sidan för man inte gillade menyn, eller fortsätta. Om man fortsätter så vill man såklart veta när restaurangen är öppen, därav ligger öppetiderna efter Meny. Osv, osv.
 
+På varje sida kommer också en bottom att visas, där står det att Restaurang Tranan har copyright, och kontaktuppgifter. Där nere kommer man hitta telefonnumret för att boka bord, numret kommer även finnas på meny och startsidan. 
+
 
