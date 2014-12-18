@@ -1,10 +1,13 @@
-![Hem](http://i.imgur.com/5u3X3YQ.png)
+![Hem](http://i.imgur.com/gJOc2jZ.png)
 ***
-![Meny](http://i.imgur.com/DYu6gVh.png)
+![Meny](http://i.imgur.com/8kZtF2s.png)
 ***
-![Öppetider](http://i.imgur.com/SIkHlDN.png)
+![Öppetider](http://i.imgur.com/hwCg1O5.png)
 ***
-![Karta](http://i.imgur.com/a7GKLXl.png)
+![Karta](http://i.imgur.com/jo31ubv.png)
+***
+![Rek.](http://i.imgur.com/SEhostI.png)
+***
 
 **CRAP och Målgruppsanpassning:**
 Våra Mockups använder sig av CRAP, för att vi har väldigt tydliga kontraster, ögat riktar sig mot det som är viktigaste på sidan, informationen. Vi har även använt oss av ett lättnavigerat tabb-system som gör det enkelt, simpelt och effektivt för användaren att utforska sidan. Vi använder oss också av färger som inte är skarpa vilket bidrar till en mer simpelt utseende och vänligare för ögat.
